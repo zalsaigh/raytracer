@@ -8,9 +8,13 @@
 #include "HittableList.h"
 #include "Utils.h"
 #include "Material.h"
+#include "Timer.hpp"
 
 int main() 
 {
+    // RAII Timer
+    Timer timer{};
+
     // World
     HittableList world;
     
